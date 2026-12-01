@@ -66,6 +66,19 @@ export const projectsData = [
     order: 1
   },
   {
+    _id: '13',
+    title: 'AVAP: Automated Vulnerability Assessment',
+    slug: 'avap-vulnerability-platform',
+    description: 'Asynchronous security auditing platform with 7 native scanning plugins, Bull/Redis queue, and explainable risk scoring.',
+    category: 'academic',
+    subcategory: 'AppSec & DevSecOps',
+    thumbnailUrl: 'https://lh3.googleusercontent.com/aida/AP1WRLsVHjv_pq9KPcACRJhZ2vT2aS5rxosuJ5koF37orSWoaOq5mvmj0AkmhOjQmQtNSAxNA8AoBFBt8CyCRWVdT-g_hX6xup6gZzwokqwqdFxpEC_vBE9ugkcoX4BxFWbLTcYZ6cS5qxKR1vOQ6sU8m2y9s-Xo79UXDLnhH4zG1EJYVgAQlOo1ohJopaiSYmKdoXzv6lVGX2mhuj2zqoXLcbTQKclOnKuWLSWMu_GugT3ZXfLHwEEvVYbk5WQK',
+    liveUrl: 'https://automated-vulnerability-assessment.vercel.app',
+    mediaUrls: [],
+    featured: true,
+    order: 2
+  },
+  {
     _id: '2',
     title: 'Deepfake Detection',
     slug: 'deepfake-detection',
@@ -75,7 +88,7 @@ export const projectsData = [
     thumbnailUrl: 'https://lh3.googleusercontent.com/aida/AP1WRLsVHjv_pq9KPcACRJhZ2vT2aS5rxosuJ5koF37orSWoaOq5mvmj0AkmhOjQmQtNSAxNA8AoBFBt8CyCRWVdT-g_hX6xup6gZzwokqwqdFxpEC_vBE9ugkcoX4BxFWbLTcYZ6cS5qxKR1vOQ6sU8m2y9s-Xo79UXDLnhH4zG1EJYVgAQlOo1ohJopaiSYmKdoXzv6lVGX2mhuj2zqoXLcbTQKclOnKuWLSWMu_GugT3ZXfLHwEEvVYbk5WQK',
     mediaUrls: [],
     featured: true,
-    order: 2
+    order: 3
   },
   {
     _id: '3',
@@ -87,7 +100,7 @@ export const projectsData = [
     thumbnailUrl: 'https://lh3.googleusercontent.com/aida/AP1WRLsVHjv_pq9KPcACRJhZ2vT2aS5rxosuJ5koF37orSWoaOq5mvmj0AkmhOjQmQtNSAxNA8AoBFBt8CyCRWVdT-g_hX6xup6gZzwokqwqdFxpEC_vBE9ugkcoX4BxFWbLTcYZ6cS5qxKR1vOQ6sU8m2y9s-Xo79UXDLnhH4zG1EJYVgAQlOo1ohJopaiSYmKdoXzv6lVGX2mhuj2zqoXLcbTQKclOnKuWLSWMu_GugT3ZXfLHwEEvVYbk5WQK',
     mediaUrls: [],
     featured: true,
-    order: 3
+    order: 4
   },
   {
     _id: '12',
@@ -99,7 +112,7 @@ export const projectsData = [
     thumbnailUrl: 'https://lh3.googleusercontent.com/aida/AP1WRLsVHjv_pq9KPcACRJhZ2vT2aS5rxosuJ5koF37orSWoaOq5mvmj0AkmhOjQmQtNSAxNA8AoBFBt8CyCRWVdT-g_hX6xup6gZzwokqwqdFxpEC_vBE9ugkcoX4BxFWbLTcYZ6cS5qxKR1vOQ6sU8m2y9s-Xo79UXDLnhH4zG1EJYVgAQlOo1ohJopaiSYmKdoXzv6lVGX2mhuj2zqoXLcbTQKclOnKuWLSWMu_GugT3ZXfLHwEEvVYbk5WQK',
     mediaUrls: [],
     featured: true,
-    order: 4
+    order: 5
   },
   {
     _id: '11',
@@ -112,7 +125,7 @@ export const projectsData = [
     liveUrl: 'https://github.com/SoraPewnaldo/Gmail-Campaigner',
     mediaUrls: [],
     featured: true,
-    order: 5
+    order: 6
   },
   {
     _id: '4',

@@ -7,9 +7,13 @@ import forensicRocImg from '../assets/forensic_roc.webp';
 import forensicConfImg from '../assets/forensic_confusion_matrix.webp';
 import ztHeroImg from '../assets/zero_trust_hero.webp';
 import ztVerificationImg from '../assets/zero_trust_verification.webp';
+import avapLoginImg from '../assets/avap_login.webp';
+import avapDashboardImg from '../assets/avap_dashboard.webp';
+import avapScansImg from '../assets/avap_scans.webp';
 
 export default function AcademicPage() {
   const [forensicTab, setForensicTab] = useState('arch'); // 'arch' | 'metrics' | 'demo'
+  const [avapTab, setAvapTab] = useState('ui'); // 'ui' | 'arch'
   const [ztTab, setZtTab] = useState('flow'); // 'flow' | 'dashboard'
   const [ztFirewall, setZtFirewall] = useState(true);
   const [ztOSChecked, setZtOSChecked] = useState(true);
@@ -290,6 +294,136 @@ export default function AcademicPage() {
               {/* Project 2 */}
               <div className="group border-l-2 border-accent-sand/40 pl-5 space-y-2">
                 <div className="flex flex-wrap items-baseline justify-between gap-2">
+                  <h3 className="font-bold text-lg text-primary">AVAP: Automated Vulnerability Assessment Platform</h3>
+                  <div className="flex flex-wrap gap-3">
+                    <a href="https://automated-vulnerability-assessment.vercel.app" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-xs text-folder-cyan hover:underline font-label-caps font-semibold">
+                      <span className="material-symbols-outlined text-xs">open_in_new</span> Live App
+                    </a>
+                    <a href="https://automated-vulnerability-assessment.onrender.com/api-docs/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-xs text-folder-cyan hover:underline font-label-caps font-semibold">
+                      <span className="material-symbols-outlined text-xs">api</span> Swagger Docs
+                    </a>
+                    <a href="https://github.com/SoraPewnaldo/Automated-Vulnerability-Assessment-Platform" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-xs text-folder-cyan hover:underline font-label-caps font-semibold">
+                      <span className="material-symbols-outlined text-xs">code</span> Github
+                    </a>
+                  </div>
+                </div>
+                <p className="font-body-md text-on-surface-variant/90 leading-relaxed">
+                  Engineered a full-stack asynchronous security auditing and vulnerability management platform delivering genuine, evidence-backed scans against authorized web applications and network perimeters with zero synthetic data.
+                </p>
+                <ul className="list-disc pl-5 space-y-1 font-body-sm text-on-surface-variant/80">
+                  <li>Orchestrated background scan jobs via Node.js, Express, Redis/Bull Queue, and MongoDB across 7 native security plugins (defensive headers, TLS/SSL chain, cookies, dotfile/banner disclosures, TCP ports, SQLi, and reflected XSS).</li>
+                  <li>Implemented an explainable 0–100 Risk Posture Index, XSS-sanitized HTML audit report generation (<code className="font-mono text-xs">escapeHtml</code> + Blob isolation), stateless JWT + Google OAuth 2.0 authentication, and tenant-isolated queries.</li>
+                  <li>Built production DevSecOps automation with a 4-container Docker Compose stack (Nginx reverse proxy &amp; rate limiting), Kubernetes manifests, 9-stage Jenkins CI/CD pipeline, Jest/Supertest API tests, and Selenium E2E regression suites.</li>
+                </ul>
+
+                {/* Interactive AVAP Showcase Panel */}
+                <div className="mt-4 bg-surface-container/50 border border-outline-variant/60 rounded-xl overflow-hidden max-w-2xl">
+                  {/* Tab headers */}
+                  <div className="flex bg-surface-container-high border-b border-outline-variant/60 font-mono text-[10px]">
+                    {[
+                      { id: 'ui', label: 'Platform UI & Captures', icon: 'dashboard' },
+                      { id: 'arch', label: 'Scanner Pipeline & Risk Model', icon: 'security' }
+                    ].map(t => (
+                      <button
+                        key={t.id}
+                        onClick={() => setAvapTab(t.id)}
+                        className={`flex items-center gap-1.5 px-4 py-2.5 border-r border-outline-variant/40 hover:bg-surface-container transition-colors ${avapTab === t.id ? 'bg-surface font-semibold text-primary border-b-2 border-b-primary' : 'text-on-surface-variant/80'}`}
+                      >
+                        <span className="material-symbols-outlined text-xs">{t.icon}</span>
+                        {t.label}
+                      </button>
+                    ))}
+                  </div>
+
+                  {/* Tab contents */}
+                  <div className="p-4 font-mono text-[10.5px] leading-relaxed text-on-surface-variant">
+                    {avapTab === 'ui' && (
+                      <div className="space-y-4">
+                        <div className="text-[10px] text-secondary uppercase font-bold tracking-wider mb-1">Production Console Captures (Click to expand)</div>
+                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                          <div className="border border-outline-variant/40 rounded-lg overflow-hidden bg-[#090B0F] p-1.5 cursor-zoom-in" onClick={() => setZoomImage(avapDashboardImg)}>
+                            <span className="text-[8px] font-bold text-gray-300 block text-center mb-1">Security Posture Dashboard</span>
+                            <img loading="lazy" decoding="async"
+                              src={avapDashboardImg}
+                              alt="AVAP Security Posture Dashboard"
+                              className="w-full h-auto object-contain max-h-[200px] transition-transform hover:scale-[1.02]"
+                            />
+                          </div>
+
+                          <div className="border border-outline-variant/40 rounded-lg overflow-hidden bg-[#090B0F] p-1.5 cursor-zoom-in" onClick={() => setZoomImage(avapScansImg)}>
+                            <span className="text-[8px] font-bold text-gray-300 block text-center mb-1">Scan Operations &amp; Live Queue</span>
+                            <img loading="lazy" decoding="async"
+                              src={avapScansImg}
+                              alt="AVAP Scan Operations Console"
+                              className="w-full h-auto object-contain max-h-[200px] transition-transform hover:scale-[1.02]"
+                            />
+                          </div>
+                        </div>
+
+                        <div className="border border-outline-variant/40 rounded-lg overflow-hidden bg-[#090B0F] p-1.5 cursor-zoom-in" onClick={() => setZoomImage(avapLoginImg)}>
+                          <span className="text-[8px] font-bold text-gray-300 block text-center mb-1">Operator Authentication &amp; OAuth 2.0 Portal</span>
+                          <img loading="lazy" decoding="async"
+                            src={avapLoginImg}
+                            alt="AVAP Operator Authentication Screen"
+                            className="w-full h-auto object-contain max-h-[210px] mx-auto transition-transform hover:scale-[1.02]"
+                          />
+                        </div>
+                      </div>
+                    )}
+
+                    {avapTab === 'arch' && (
+                      <div className="space-y-4">
+                        <div className="text-[10px] text-secondary uppercase font-bold tracking-wider mb-1">Asynchronous Scanning Pipeline &amp; Severity Weights</div>
+
+                        <div className="flex flex-col sm:flex-row items-center gap-2 text-center text-[9px]">
+                          <div className="bg-surface border border-outline-variant/60 px-2.5 py-2 rounded w-full sm:w-auto">
+                            <span className="font-bold block text-primary">Target Origin</span>
+                            <span className="text-[7.5px] opacity-75">DNS &amp; Scope Check</span>
+                          </div>
+                          <span className="text-secondary font-bold rotate-90 sm:rotate-0">→</span>
+                          <div className="bg-surface border border-outline-variant/60 px-2.5 py-2 rounded w-full sm:w-auto">
+                            <span className="font-bold block text-primary">Bull + Redis</span>
+                            <span className="text-[7.5px] opacity-75">Async Worker Bus</span>
+                          </div>
+                          <span className="text-secondary font-bold rotate-90 sm:rotate-0">→</span>
+                          <div className="bg-surface border border-outline-variant/60 px-2.5 py-2 rounded w-full sm:w-auto">
+                            <span className="font-bold block text-primary">7 Native Plugins</span>
+                            <span className="text-[7.5px] opacity-75">TLS, Headers, Ports, SQLi/XSS</span>
+                          </div>
+                          <span className="text-secondary font-bold rotate-90 sm:rotate-0">→</span>
+                          <div className="bg-primary/5 border border-primary/20 text-primary px-2.5 py-2 rounded w-full sm:w-auto font-bold">
+                            <span>Risk Posture Index</span>
+                            <span className="text-[7.5px] block opacity-90">0–100 + Escaped Report</span>
+                          </div>
+                        </div>
+
+                        <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 pt-1 text-[9px]">
+                          <div className="bg-red-500/10 border border-red-500/30 rounded p-2 text-center">
+                            <div className="font-bold text-red-700">CRITICAL</div>
+                            <div className="opacity-80">+25 pts / finding</div>
+                          </div>
+                          <div className="bg-orange-500/10 border border-orange-500/30 rounded p-2 text-center">
+                            <div className="font-bold text-orange-700">HIGH</div>
+                            <div className="opacity-80">+15 pts / finding</div>
+                          </div>
+                          <div className="bg-amber-500/10 border border-amber-500/30 rounded p-2 text-center">
+                            <div className="font-bold text-amber-700">MEDIUM</div>
+                            <div className="opacity-80">+6 pts / finding</div>
+                          </div>
+                          <div className="bg-slate-500/10 border border-slate-500/30 rounded p-2 text-center">
+                            <div className="font-bold text-slate-700">LOW</div>
+                            <div className="opacity-80">+2 pts / finding</div>
+                          </div>
+                        </div>
+                      </div>
+                    )}
+                  </div>
+                </div>
+              </div>
+
+              {/* Project 3 */}
+              <div className="group border-l-2 border-accent-sand/40 pl-5 space-y-2">
+                <div className="flex flex-wrap items-baseline justify-between gap-2">
                   <h3 className="font-bold text-lg text-primary">ZeroIAM: Automated Trust Scoring Engine for Zero Trust Access</h3>
                   <div className="flex gap-3">
                     <a href="https://github.com/SoraPewnaldo/Zero-trust" target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-xs text-folder-cyan hover:underline font-label-caps font-semibold">
@@ -444,7 +578,7 @@ export default function AcademicPage() {
                 </div>
               </div>
 
-              {/* Project 3 */}
+              {/* Project 4 */}
               <div className="group border-l-2 border-accent-sand/40 pl-5 space-y-2">
                 <div className="flex flex-wrap items-baseline justify-between gap-2">
                   <h3 className="font-bold text-lg text-primary">Security Studio: Privacy-Focused Security Workspace</h3>
@@ -459,7 +593,7 @@ export default function AcademicPage() {
                 </ul>
               </div>
 
-              {/* Project 4 */}
+              {/* Project 5 */}
               <div className="group border-l-2 border-accent-sand/40 pl-5 space-y-2">
                 <div className="flex flex-wrap items-baseline justify-between gap-2">
                   <h3 className="font-bold text-lg text-primary">Gmail Campaigner: Open-Source Email Outreach</h3>
@@ -479,7 +613,7 @@ export default function AcademicPage() {
                 </ul>
               </div>
 
-              {/* Project 5 */}
+              {/* Project 6 */}
               <div className="group border-l-2 border-accent-sand/40 pl-5 space-y-2">
                 <div className="flex flex-wrap items-baseline justify-between gap-2">
                   <h3 className="font-bold text-lg text-primary">Smart Fitness and Exercise Tracker</h3>
@@ -695,10 +829,12 @@ export default function AcademicPage() {
                 { name: 'REST APIs', level: 'Intermediate' },
                 { name: 'MySQL & MongoDB', level: 'Intermediate' },
                 { name: 'PostgreSQL & SQLite', level: 'Intermediate' },
+                { name: 'Redis & Bull Queue', level: 'Intermediate' },
                 { name: 'Docker & Jenkins', level: 'Intermediate' },
                 { name: 'Prisma & GitHub Actions', level: 'Intermediate' },
                 { name: 'Linux', level: 'Intermediate' },
                 { name: 'Autopsy & Digital Forensics', level: 'Intermediate' },
+                { name: 'Selenium & Jest Testing', level: 'Intermediate' },
                 { name: 'Ethical Hacking & Pentesting', level: 'Intermediate' }
               ].map(skill => (
                 <span key={skill.name} className={`group relative px-3 py-1 bg-white-paper border border-outline-variant font-caption rounded-full cursor-default ${skill.isCore ? 'font-semibold' : ''}`}>
