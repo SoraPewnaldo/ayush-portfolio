@@ -48,7 +48,7 @@ export default function AcademicPage() {
             Academic <br/> &amp; Research.
           </h1>
           <p className="font-body-lg text-secondary leading-relaxed mb-8 border-l-4 border-accent-sand pl-6 italic">
-            "Computer Science student specializing in Cybersecurity, with project experience in AI-based deepfake detection, Zero Trust access, security tooling, and hybrid cloud security architecture. Skilled in Python, deep learning, model evaluation, network security concepts, and web development."
+            "Computer Science student specializing in Cybersecurity, with hands-on experience building automated vulnerability assessment platforms, AI-based deepfake detection models, Zero Trust access engines, and hybrid cloud security architectures. Skilled in Python, Node.js, React, deep learning, application security, Docker, and CI/CD."
           </p>
           <div className="flex flex-wrap gap-4 mb-8">
             <a href="mailto:ayush.dakwal23@st.niituniversity.in" className="inline-flex items-center gap-1.5 text-sm bg-white-paper/60 px-4 py-2 border border-outline-variant rounded-full text-secondary hover:text-primary hover:bg-white transition-all shadow-sm">
@@ -732,7 +732,7 @@ export default function AcademicPage() {
                 <h3 className="font-label-caps uppercase tracking-widest text-xs">Current Focus</h3>
               </div>
               <p className="font-body-md text-on-primary-container/90 leading-relaxed">
-                Aiming to build a career as a cybersecurity and AI researcher focusing on digital forensics and secure AI systems.
+                Building a career across cybersecurity engineering, AppSec, and AI research—specializing in automated vulnerability assessment, digital forensics, and secure full-stack cloud systems.
               </p>
             </div>
 
@@ -747,6 +747,7 @@ export default function AcademicPage() {
                 <div className="text-tertiary-fixed-dim">sys_status --check</div>
                 <div>&gt; Integrity Check: <span className="text-tertiary-fixed">PASS</span></div>
                 <div>&gt; AI_Forensics: <span className="text-tertiary-fixed">ACTIVE</span></div>
+                <div>&gt; Vuln_Scanner: <span className="text-tertiary-fixed">ONLINE</span></div>
                 <div>&gt; Zero_Trust: <span className="text-tertiary-fixed">ENFORCED</span></div>
                 <div className="mt-4 text-accent-sand">System Status: Secure</div>
                 <div className="animate-pulse">_</div>
@@ -819,19 +820,24 @@ export default function AcademicPage() {
                 { name: 'Vision Transformers (ViT)', level: 'Intermediate' },
                 { name: 'Transfer Learning', level: 'Intermediate' },
                 { name: 'Model Evaluation (AUC/HTER)', level: 'Intermediate' },
+                { name: 'Vulnerability Assessment', level: 'Intermediate', isCore: true },
+                { name: 'AppSec (OWASP / SQLi / XSS)', level: 'Intermediate', isCore: true },
+                { name: 'TLS/SSL & Security Headers', level: 'Intermediate' },
+                { name: 'JWT & OAuth 2.0', level: 'Intermediate' },
                 { name: 'Hybrid Cloud Security', level: 'Intermediate', isCore: true },
                 { name: 'IAM & Access Control', level: 'Intermediate' },
                 { name: 'Network Security & Segmentation', level: 'Intermediate' },
                 { name: 'AWS Security Groups & VPCs', level: 'Intermediate' },
                 { name: 'Kubernetes & Microservices Security', level: 'Intermediate' },
                 { name: 'Next.js & React', level: 'Intermediate' },
-                { name: 'Node.js & Express', level: 'Intermediate' },
-                { name: 'REST APIs', level: 'Intermediate' },
+                { name: 'Node.js & Express', level: 'Intermediate', isCore: true },
+                { name: 'REST APIs & Swagger', level: 'Intermediate' },
                 { name: 'MySQL & MongoDB', level: 'Intermediate' },
                 { name: 'PostgreSQL & SQLite', level: 'Intermediate' },
                 { name: 'Redis & Bull Queue', level: 'Intermediate' },
-                { name: 'Docker & Jenkins', level: 'Intermediate' },
-                { name: 'Prisma & GitHub Actions', level: 'Intermediate' },
+                { name: 'Docker & Nginx', level: 'Intermediate' },
+                { name: 'Jenkins & GitHub Actions', level: 'Intermediate' },
+                { name: 'Prisma ORM', level: 'Intermediate' },
                 { name: 'Linux', level: 'Intermediate' },
                 { name: 'Autopsy & Digital Forensics', level: 'Intermediate' },
                 { name: 'Selenium & Jest Testing', level: 'Intermediate' },
@@ -852,7 +858,7 @@ export default function AcademicPage() {
             <div className="absolute -top-3 left-1/2 -translate-x-1/2 w-12 h-6 bg-white/40 rotate-1 opacity-50"></div>
             <span className="material-symbols-outlined text-[20px] text-accent-sand block mb-2">edit_note</span>
             <p className="font-caption text-primary-container italic leading-relaxed">
-              "Objective: Computer Science student specializing in Cybersecurity, with project experience in AI-based deepfake detection, Zero Trust access, security tooling, and hybrid cloud security architecture."
+              "Objective: Computer Science student specializing in Cybersecurity, with project experience in automated vulnerability assessment, AI-based deepfake detection, Zero Trust access, security tooling, and hybrid cloud security architecture."
             </p>
           </div>
         </aside>

@@ -54,7 +54,7 @@ export default function Desktop() {
               <div className="space-y-1 text-on-surface-variant/90 border-t border-on-surface-variant/10 pt-1.5">
                 <div className="flex items-start gap-1">
                   <span className="text-primary font-bold">»</span>
-                  <span>Aspiring SOC Analyst &amp; Penetration Tester</span>
+                  <span>AppSec Engineer, SOC Analyst &amp; Pentester</span>
                 </div>
                 <div className="flex items-start gap-1">
                   <span className="text-primary font-bold">»</span>
@@ -66,7 +66,7 @@ export default function Desktop() {
                 </div>
                 <div className="flex items-start gap-1">
                   <span className="text-primary font-bold">»</span>
-                  <span className="text-[10px] opacity-80">Python • Linux • Adobe Premiere Pro</span>
+                  <span className="text-[10px] opacity-80">Python • Node.js • Docker • Linux • Premiere Pro</span>
                 </div>
               </div>
             </div>
@@ -181,7 +181,7 @@ export default function Desktop() {
             <div className="space-y-1 text-on-surface-variant/90 border-t border-on-surface-variant/10 pt-1.5">
               <div className="flex items-start gap-1">
                 <span className="text-primary font-bold">»</span>
-                <span>Aspiring SOC Analyst &amp; Penetration Tester</span>
+                <span>AppSec Engineer, SOC Analyst &amp; Pentester</span>
               </div>
               <div className="flex items-start gap-1">
                 <span className="text-primary font-bold">»</span>
@@ -193,7 +193,7 @@ export default function Desktop() {
               </div>
               <div className="flex items-start gap-1">
                 <span className="text-primary font-bold">»</span>
-                <span className="text-[10px] opacity-80">Python • Linux • Adobe Premiere Pro</span>
+                <span className="text-[10px] opacity-80">Python • Node.js • Docker • Linux • Premiere Pro</span>
               </div>
             </div>
           </div>

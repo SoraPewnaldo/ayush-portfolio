@@ -40,7 +40,7 @@ export default function AboutPage() {
               <h2 className="font-headline-md text-headline-md">Introduction</h2>
             </div>
             <p className="font-body-md text-on-surface-variant leading-relaxed">
-              I am a Computer Science undergraduate at NIIT University with a strong focus on Cybersecurity and AI. Driven by a passion for solving complex digital challenges, my academic and project experiences span deep learning applications, forensic AI, and deepfake detection systems. I aim to contribute to the future of digital forensics and secure AI architectures, combining analytical rigor with technical expertise to build resilient, reliable software systems.
+              I am a Computer Science undergraduate at NIIT University specializing in Cybersecurity and AI. My hands-on engineering spans automated vulnerability assessment platforms, Zero Trust access engines, forensic AI, and deepfake detection systems. Combining analytical rigor with full-stack and DevSecOps practices, I build resilient security tooling, automated auditing pipelines, and trustworthy software systems.
             </p>
             <div className="mt-6 w-full h-64 sm:h-96 md:h-[520px] rounded bg-surface-variant relative overflow-hidden group">
               <div className="absolute inset-0 bg-cover transition-transform duration-700 group-hover:scale-105" style={{ backgroundImage: `url(${Ayush})`, backgroundPosition: 'center 50%' }}></div>
@@ -68,10 +68,14 @@ export default function AboutPage() {
                 { name: 'Autopsy & Forensics', level: 'Intermediate' },
                 { name: 'Nmap & Pentesting', level: 'Intermediate' },
                 { name: 'Ethical Hacking', level: 'Intermediate' },
-                { name: 'Vulnerability Assessment', level: 'Intermediate' },
-                { name: 'Application Security', level: 'Intermediate' },
+                { name: 'Vulnerability Assessment', level: 'Intermediate', isCore: true },
+                { name: 'Application Security (OWASP)', level: 'Intermediate', isCore: true },
+                { name: 'Node.js, Express & React', level: 'Intermediate', isCore: true },
+                { name: 'Redis, Bull Queue & MongoDB', level: 'Intermediate' },
+                { name: 'TLS/SSL, JWT & OAuth 2.0', level: 'Intermediate' },
                 { name: 'Access Control & Firewalls', level: 'Intermediate' },
-                { name: 'Docker & CI/CD', level: 'Intermediate' },
+                { name: 'Docker, Nginx & Kubernetes', level: 'Intermediate' },
+                { name: 'Jenkins CI/CD & Selenium', level: 'Intermediate' },
               ].map(skill => (
                 <span key={skill.name} className={`group relative px-4 py-2 bg-white-paper rounded-full border border-outline-variant/60 shadow-sm cursor-default ${skill.isCore ? 'font-semibold text-primary' : ''}`}>
                   {skill.name}

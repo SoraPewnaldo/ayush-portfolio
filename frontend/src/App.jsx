@@ -24,9 +24,9 @@ function PageMetadata() {
     };
 
     const descriptions = {
-      '/': 'Portfolio of Ayush Dakwal, a Cybersecurity & AI Researcher specializing in digital forensics, secure AI systems, and zero-trust architectures.',
-      '/folder/about': 'Background, vitals, core philosophy, and technical toolkit of Ayush Dakwal.',
-      '/folder/academic': 'Academic coursework, AI & digital forensics research, Cisco internships, and cybersecurity engineering projects by Ayush Dakwal.',
+      '/': 'Portfolio of Ayush Dakwal, a Cybersecurity & AI Researcher specializing in automated vulnerability assessment, digital forensics, secure AI systems, and zero-trust architectures.',
+      '/folder/about': 'Background, vitals, DevSecOps & AppSec skills, and technical toolkit of Ayush Dakwal.',
+      '/folder/academic': 'Academic coursework, AVAP vulnerability platform, AI & digital forensics research, Cisco internships, and Zero Trust engineering by Ayush Dakwal.',
       '/folder/freelance': 'Digital design, brand identities, and multimedia creative work by Ayush Dakwal.',
       '/folder/extracurricular': 'Theatre, dramatics, leadership as Secretary of Rangmanch NU, and cultural accomplishments.'
     };

@@ -8,7 +8,7 @@ export const contentData = [
         { heading: 'Overview', text: 'Cybersecurity student, AI researcher, and creative leader exploring the intersections of technology and human narrative.' },
         { heading: 'Introduction', text: 'My journey began with an innate curiosity to understand how things work beneath the surface. What started as exploring lines of code quickly evolved into a deep passion for cybersecurity and AI research. Today, I am focused on uncovering vulnerabilities and building secure, intelligent systems for an interconnected world.' },
         { heading: 'Vitals', text: 'Ayush Dakwal\nDegree: B.Tech CSE (Cybersecurity)\nLocation: NIIT University\nCurrent Focus: Digital Forensics' },
-        { heading: 'What I Build', text: 'Cybersecurity Engineering, Digital Forensics Research, Secure AI Systems, Zero Trust Security, Creative Digital Experiences' },
+        { heading: 'What I Build', text: 'Automated Vulnerability Assessment Platforms, Cybersecurity Engineering, Digital Forensics Research, Secure AI Systems, Zero Trust Security, Creative Digital Experiences' },
         { heading: 'Beyond Technology', text: 'When I step away from the keyboard, I step onto the stage. Theatre and event management are my playgrounds for understanding human emotion and logistical chaos.' }
       ]
     })
@@ -20,9 +20,9 @@ export const contentData = [
     content: JSON.stringify({
       sections: [
         { heading: 'Focus', text: 'I am a Cybersecurity student focused on building secure systems and exploring how artificial intelligence can strengthen digital trust.' },
-        { heading: 'Research Philosophy', text: 'Through research and hands-on projects, I have worked on deepfake detection, digital evidence analysis, Zero Trust Architecture, and intelligent trust-scoring systems. My approach combines academic research with practical engineering, allowing me to explore both the theory and implementation of secure technologies. My interests lie at the intersection of cybersecurity, digital forensics, machine learning, and cloud security.' },
-        { heading: 'Current Focus', text: 'Building trustworthy systems that can detect, analyze, and respond to modern cybersecurity challenges while advancing research in AI-powered digital forensics.' },
-        { heading: 'Core Competencies', text: 'Secure AI Systems, Cloud Security, Threat Analysis, Computer Vision, Encryption' }
+        { heading: 'Research Philosophy', text: 'Through research and full-stack engineering, I have built automated vulnerability assessment platforms (AVAP), AI deepfake detection pipelines, digital evidence analyzers, and Zero Trust trust-scoring systems. My work blends academic rigor with production AppSec and DevSecOps engineering—covering TLS/SSL inspection, SQLi/XSS detection, machine learning, and cloud security.' },
+        { heading: 'Current Focus', text: 'Building resilient AppSec tooling and trustworthy AI systems that detect vulnerabilities, analyze digital evidence, and harden modern web and cloud architectures.' },
+        { heading: 'Core Competencies', text: 'Vulnerability Assessment, AppSec (OWASP / SQLi / XSS), Secure AI Systems, Node.js & React, Docker & CI/CD, Cloud Security' }
       ]
     })
   },
